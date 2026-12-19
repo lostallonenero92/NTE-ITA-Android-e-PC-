@@ -6,12 +6,14 @@ Ecco la procedura completa per chiunque voglia giocare in italiano su smartphone
 
 1. Dove scaricare i file necessari
 
+Pacchetto rar con i 4 file: https://drive.google.com/file/d/1mg0MST6OvEHaSAY38bljXQobXhbg-w9D/view?usp=drivesdk
+
 Per far funzionare la mod su Android servono 4 file specifici (tutti appartenenti al chunk 999). Potete scaricarli gratuitamente dalle rispettive pagine GitHub degli autori:
-• Dalla repository GitHub di HeroesBlack (https://github.com):
+• Dalla repository GitHub di HeroesBlack (https://github.com/HeroesBlack/nte-IT):
 	• pakchunk999-Windows_999_P.sig
 	• pakchunk999-Windows_999_P.ucas
 	• pakchunk999-Windows_999_P.utoc
-• Dalla repository GitHub di Sici29 (https://github.com, cartella payload della release v1.5):
+• Dalla repository GitHub di Sici29 (https://github.com/Sici29/NTE-Italian-Translation, cartella payload della release v1.5):
 	• pakchunk999-Windows_999_P.pak (sostituisce eventuale .pak più vecchio con la versione aggiornata a tutte le 121.528 stringhe tradotte)
 (Nota: in alternativa trovate i link diretti nel primo commento).
 
