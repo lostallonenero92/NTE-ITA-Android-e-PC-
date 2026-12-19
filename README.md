@@ -19,7 +19,7 @@ Per far funzionare la mod su Android servono 3 file specifici (tutti appartenent
 
 	• pakchunk999-Windows_999_P.pak (sostituisce eventuale .pak più vecchio con la versione aggiornata a tutte le 121.528 stringhe tradotte)
 
-(Nota: in alternativa trovate i link diretti nel primo commento).
+Pacchetto unico zip: https://drive.google.com/file/d/1GqL4KlNdhpGkrJpXr9YqZWPFunJxc9st/view
 
 2. App richieste su Android
 
