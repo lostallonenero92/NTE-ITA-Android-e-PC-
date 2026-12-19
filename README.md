@@ -6,7 +6,7 @@ Ecco la procedura completa per chiunque voglia giocare in italiano su smartphone
 
 1. Dove scaricare i file necessari
 
-Pacchetto rar con i 4 file: https://drive.google.com/file/d/1mg0MST6OvEHaSAY38bljXQobXhbg-w9D/view?usp=drivesdk
+Pacchetto rar con i 4 file: https://drive.google.com/file/d/1mg0MST6OvEHaSAY38bljXQobXhbg-w9D/view
 
 Per far funzionare la mod su Android servono 4 file specifici (tutti appartenenti al chunk 999). Potete scaricarli gratuitamente dalle rispettive pagine GitHub degli autori:
 • Dalla repository GitHub di HeroesBlack (https://github.com/HeroesBlack/nte-IT):
