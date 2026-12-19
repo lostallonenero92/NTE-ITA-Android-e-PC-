@@ -23,15 +23,13 @@ Pacchetto unico zip: https://drive.google.com/file/d/1GqL4KlNdhpGkrJpXr9YqZWPFun
 
 2. App richieste su Android
 
-• Shizuku e ZArchiver (entrambi gratuiti sul Play Store), indispensabili per accedere alla cartella protetta Android/data su Android 13, 14, 15+.
+• Shizuku e ZArchiver (entrambi gratuiti sul Play Store), indispensabili per accedere alla cartella protetta Android/data su Android 13, 14, 15+.Su PC si ha l'accesso alla cartella data di android e non c'è bisogno di utilizzare shizuku e ZArchiver!
 
 3. Procedura di installazione
 
 1. Sblocca l'accesso ad Android/data:
 	• Avvia Shizuku tramite il Debug Wireless dalle Opzioni sviluppatore del telefono.
 	• Apri ZArchiver, vai in Impostazioni -> Root -> Tipo di accesso Root e imposta Shizuku.
-
-Su PC si ha l'accesso alla cartella data di android e non c'è bisogno di utilizzare shizuku e ZArchiver!
 
 2. Vai nella cartella delle patch del gioco:
 	• Apri il percorso:
