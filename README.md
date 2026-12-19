@@ -1,4 +1,4 @@
-# Traduzione NTE-ITA-Android-e-PC
+# Traduzione per NTE ITA Android e PC!!!
 
 [GUIDA] Come installare la traduzione italiana di Neverness to Everness (NTE) su Android
 Ciao a tutti! Dopo diversi tentativi sono riuscito a far funzionare la traduzione italiana completa anche sulla versione Android di Neverness to Everness, senza bisogno di root o PC, combinando i file di struttura di HeroesBlack con il pacchetto aggiornato alla v1.5 di Sici29.
