@@ -15,7 +15,6 @@ Per far funzionare la mod su Android servono 4 file specifici (tutti appartenent
 	• pakchunk999-Windows_999_P.utoc
 • Dalla repository GitHub di Sici29 (https://github.com/Sici29/NTE-Italian-Translation, cartella payload della release v1.5):
 	• pakchunk999-Windows_999_P.pak (sostituisce eventuale .pak più vecchio con la versione aggiornata a tutte le 121.528 stringhe tradotte)
-(Nota: in alternativa trovate i link diretti nel primo commento).
 
 2. App richieste su Android
 
